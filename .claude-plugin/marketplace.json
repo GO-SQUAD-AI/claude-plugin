@@ -1,7 +1,7 @@
 {
-  "name": "squad",
+  "name": "gosquad",
   "owner": {
-    "name": "Squad",
+    "name": "GoSquad",
     "url": "https://www.gosquad.ai"
   },
   "metadata": {
@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "squad",
+      "name": "gosquad",
       "source": "./",
       "description": "Connect your Squad account to work with recruiting information using the tools available to your account.",
       "category": "productivity",

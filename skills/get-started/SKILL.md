@@ -7,9 +7,9 @@ description: Connect and verify a Squad account. Use when the user asks to set u
 
 Squad's MCP server is `https://app.gosquad.ai/api/mcp`. Sign-in is OAuth in the browser; Claude never handles the credentials.
 
-1. **Reuse an existing connection.** Squad tools may already be available, either from this plugin (names like `mcp__plugin_squad_squad__*`) or from a Squad connector added in claude.ai (names like `mcp__claude_ai_Squad__*`). If either works, use it and don't ask the user to connect again.
+1. **Reuse an existing connection.** Squad tools may already be available, either from this plugin (names like `mcp__plugin_gosquad_squad__*`) or from a Squad connector added in claude.ai (names like `mcp__claude_ai_Squad__*`). If either works, use it and don't ask the user to connect again.
 2. **If not connected, walk the user through sign-in for their app.** Never ask for passwords, API keys or tokens in chat.
-   - Claude Code: run `/mcp`, choose `plugin:squad:squad`, then **Authenticate**. A browser opens Squad's sign-in and consent page. Once approved, the tools appear without a restart.
+   - Claude Code: run `/mcp`, choose `plugin:gosquad:squad`, then **Authenticate**. A browser opens Squad's sign-in and consent page. Once approved, the tools appear without a restart.
    - Claude desktop app or claude.ai: open **Settings → Connectors**, find Squad, and choose **Connect**.
    - If sign-in fails or the account lacks access, explain what happened and point to the same reconnect flow. Never work around permission checks.
 3. **Discover, don't assume.** Look at the Squad tools actually available and their descriptions and input schemas. Never make up tool names, permissions or capabilities. If you can't list the tools, say verification is incomplete. Follow the server's own instructions, such as preview-before-apply for any tool that takes `apply`.

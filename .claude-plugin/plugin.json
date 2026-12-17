@@ -1,8 +1,7 @@
 {
-  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "gosquad",
   "displayName": "GoSquad",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Connect your Squad account to work with recruiting information (roles, candidates, pipeline, matches) using the tools available to your account.",
   "author": {
     "name": "GoSquad",

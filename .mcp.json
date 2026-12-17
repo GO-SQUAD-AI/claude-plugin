@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "squad": {
+      "type": "http",
+      "url": "https://app.gosquad.ai/api/mcp"
+    }
+  }
+}

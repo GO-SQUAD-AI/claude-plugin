@@ -1,0 +1,19 @@
+{
+  "name": "squad",
+  "owner": {
+    "name": "Squad",
+    "url": "https://www.gosquad.ai"
+  },
+  "metadata": {
+    "description": "Squad's plugin for Claude."
+  },
+  "plugins": [
+    {
+      "name": "squad",
+      "source": "./",
+      "description": "Connect your Squad account to work with recruiting information using the tools available to your account.",
+      "category": "productivity",
+      "homepage": "https://www.gosquad.ai"
+    }
+  ]
+}

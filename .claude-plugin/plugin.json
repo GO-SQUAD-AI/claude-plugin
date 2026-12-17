@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "squad",
+  "version": "0.1.0",
+  "description": "Connect your Squad account to work with recruiting information (roles, candidates, pipeline, matches) using the tools available to your account.",
+  "author": {
+    "name": "Squad",
+    "url": "https://www.gosquad.ai"
+  },
+  "homepage": "https://www.gosquad.ai",
+  "privacyPolicyUrl": "https://www.gosquad.ai/privacy",
+  "license": "MIT",
+  "keywords": [
+    "recruiting",
+    "roles",
+    "candidates"
+  ]
+}

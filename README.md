@@ -1,6 +1,6 @@
 # GoSquad for Claude
 
-Connects Claude to your Squad recruiting workspace at app.gosquad.ai, so you can work with your roles, candidates and pipeline from a Claude chat. What you can do depends on your Squad account. The first time Claude uses a Squad tool, you sign in with your Squad account on Squad's own page in your browser.
+Connects Claude to your Squad recruiting workspace through Squad's MCP server (`https://app.gosquad.ai/api/mcp`). What you can do depends on the tools Squad exposes and your account's permissions. You need to sign in.
 
 ## What the Squad tools can do
 
@@ -13,8 +13,25 @@ Squad staff accounts also get admin tools that can create, edit, publish, pause 
 
 Claude sends, changes or deletes something only when you ask, and most of these actions show you a preview to confirm first.
 
-## Get started
+## What's inside
 
-Ask Claude "Connect my Squad account and show me what I can do." The included get-started skill checks your connection and explains what your account can do.
+- `.mcp.json`: the Squad MCP server (streamable HTTP). OAuth runs automatically: Claude discovers Squad's authorization server, registers itself (dynamic client registration) and opens the browser to sign in. No client ID or secret is stored here.
+- `skills/get-started`: connects and verifies the account and explains what's available. Run it as `/gosquad:get-started`, or ask "Connect my Squad account and show me what I can do."
+
+## Install
+
+**Claude Code:**
+
+```
+/plugin install gosquad --marketplace GO-SQUAD-AI/claude-plugin
+```
+
+On older versions, run `/plugin marketplace add GO-SQUAD-AI/claude-plugin` and then `/plugin install gosquad@gosquad`.
+
+Then run `/mcp`, choose `plugin:gosquad:squad`, and choose **Authenticate**. A browser opens Squad's sign-in page.
+
+**claude.ai, Claude desktop app or Cowork:** add Squad as a custom connector under **Settings → Connectors → Add custom connector**, with the URL `https://app.gosquad.ai/api/mcp`, then choose **Connect** and sign in to Squad.
+
+If you've already added Squad as a claude.ai connector, you don't need this plugin's server too. You'd just get the same tools twice.
 
 Privacy: https://www.gosquad.ai/privacy
